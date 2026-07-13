@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>NSScreenCaptureUsageDescription</key>
+  <string>Seminar 需要读取网课画面与系统音频，才能回答问题并生成学习笔记。</string>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>Seminar 可在你主动提问时使用麦克风接收问题。</string>
+</dict>
+</plist>
